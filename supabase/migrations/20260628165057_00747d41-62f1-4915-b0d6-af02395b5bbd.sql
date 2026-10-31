@@ -1,0 +1,1 @@
+ALTER TABLE public.trips ADD COLUMN IF NOT EXISTS input_hash TEXT; CREATE INDEX IF NOT EXISTS trips_user_input_hash_idx ON public.trips(user_id, input_hash);
